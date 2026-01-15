@@ -1,0 +1,276 @@
+:root {
+    --bg-gradient: linear-gradient(to bottom right, #0f172a, #581c87, #0f172a);
+    --blur-bg: rgba(0, 0, 0, 0.2);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --text-primary: #ffffff;
+    --text-secondary: #d1d5db;
+    --hover-bg: rgba(255, 255, 255, 0.05);
+    --active-bg: rgba(255, 255, 255, 0.1);
+    --button-gradient: linear-gradient(to right, #9333ea, #ec4899);
+    --button-hover-gradient: linear-gradient(to right, #7e22ce, #db2777);
+    --green-button: #16a34a;
+    --green-hover: #15803d;
+    --purple-accent: #a855f7;
+}
+
+.min-h-screen {
+    min-height: 100vh;
+    background: var(--bg-gradient);
+}
+
+.fixed.inset-0.overflow-hidden.pointer-events-none {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.absolute.top-0.left-1\/4.w-96.h-96.bg-purple-500\/20.rounded-full.blur-3xl.animate-pulse {
+    position: absolute;
+    top: 0;
+    left: 25%;
+    width: 24rem;
+    height: 24rem;
+    background-color: rgba(168, 85, 247, 0.2);
+    border-radius: 9999px;
+    filter: blur(64px);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.absolute.bottom-0.right-1\/4.w-96.h-96.bg-blue-500\/20.rounded-full.blur-3xl.animate-pulse {
+    position: absolute;
+    bottom: 0;
+    right: 25%;
+    width: 24rem;
+    height: 24rem;
+    background-color: rgba(59, 130, 246, 0.2);
+    border-radius: 9999px;
+    filter: blur(64px);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.relative.z-10 {
+    position: relative;
+    z-index: 10;
+}
+
+header.border-b.backdrop-blur-xl.bg-black\/20 {
+    border-bottom-width: 1px;
+    border-color: var(--border-color);
+    backdrop-filter: blur(12px);
+    background-color: var(--blur-bg);
+}
+
+.max-w-7xl.mx-auto.px-4.sm\:px-6.lg\:px-8 {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+    .px-4.sm\:px-6 {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .px-4.lg\:px-8 {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+.flex.items-center.justify-between.h-20 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 5rem;
+}
+
+.flex.items-center.space-x-8 {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.flex.items-center.space-x-4 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hidden.md\:flex.space-x-1 {
+    display: none;
+    gap: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    .hidden.md\:flex {
+        display: flex;
+    }
+}
+
+.px-6.py-3.rounded-lg.font-medium.transition-all.bg-white\/10.text-white {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.15s ease-in-out;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.px-6.py-3.rounded-lg.font-medium.transition-all.text-gray-300.hover\:bg-white\/5.hover\:text-white {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.15s ease-in-out;
+    color: #d1d5db;
+}
+
+.px-6.py-3.rounded-lg.font-medium.transition-all.text-gray-300.hover\:bg-white\/5:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.px-6.py-3.rounded-lg.font-medium.transition-all.text-gray-300.hover\:text-white:hover {
+    color: #ffffff;
+}
+
+.px-3.py-2.rounded-lg.bg-white\/5.hover\:bg-white\/10.transition-colors.text-gray-300.text-sm.flex.items-center.space-x-1 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: background-color 0.15s ease-in-out;
+    color: #d1d5db;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.px-3.py-2.rounded-lg.bg-white\/5.hover\:bg-white\/10:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.absolute.top-full.right-0.mt-2.w-40.bg-slate-900\/95.backdrop-blur-xl.border.border-white\/10.rounded-lg.shadow-xl.overflow-hidden.z-50 {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.5rem;
+    width: 10rem;
+    background-color: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-color: var(--border-color);
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    z-index: 50;
+}
+
+.w-full.px-4.py-2.text-left.text-sm.hover\:bg-white\/10.text-gray-300 {
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    text-align: left;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    transition: background-color 0.15s ease-in-out;
+    color: #d1d5db;
+}
+
+.w-full.px-4.py-2.text-left.text-sm.hover\:bg-white\/10:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.w-full.px-4.py-2.text-left.text-sm.hover\:bg-white\/10.text-purple-400.bg-white\/5 {
+    color: var(--purple-accent);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.px-4.py-2.rounded-lg.font-medium.text-sm.flex.items-center.space-x-2.bg-green-600.hover\:bg-green-700.text-white {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--green-button);
+    color: #ffffff;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.px-4.py-2.rounded-lg.font-medium.text-sm.flex.items-center.space-x-2.bg-green-600.hover\:bg-green-700:hover {
+    background-color: var(--green-hover);
+}
+
+.px-4.py-2.rounded-lg.font-medium.text-sm.flex.items-center.space-x-2.bg-gradient-to-r.from-purple-600.to-pink-600.hover\:from-purple-700.hover\:to-pink-700.text-white {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-image: var(--button-gradient);
+    color: #ffffff;
+    transition: background-image 0.15s ease-in-out;
+}
+
+.px-4.py-2.rounded-lg.font-medium.text-sm.flex.items-center.space-x-2.bg-gradient-to-r.from-purple-600.to-pink-600.hover\:from-purple-700:hover {
+    background-image: var(--button-hover-gradient);
+}
+
+.px-4.py-2.rounded-lg.font-medium.text-sm.flex.items-center.space-x-2.bg-gradient-to-r.from-purple-600.to-pink-600.hover\:to-pink-700:hover {
+    background-image: var(--button-hover-gradient);
+}
+
+main.max-w-7xl.mx-auto.px-4.sm\:px-6.lg\:px-8.py-8 {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* 注意：动画如 initial/animate/exit 是 Framer Motion 的，不在 CSS 中。 */
